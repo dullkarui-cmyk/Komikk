@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <title>KOMIKK — Baca Komik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">KOMIKK<span>.</span></a>
+    <a class="top-link" href="#daftar">Daftar Komik</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TEMPAT BACA KOMIK</p>
+        <h1>Cerita seru,<br><span>dibaca tanpa batas.</span></h1>
+        <p class="intro">Baca komik favoritmu dengan nyaman dalam format vertikal.</p>
+        <a class="primary-btn" href="#daftar">Mulai membaca</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card"><span>K</span><small>KOMIKK</small></div>
+      </div>
+    </section>
+
+    <section class="catalog" id="daftar">
+      <div class="section-heading">
+        <div><p class="eyebrow">KOLEKSI</p><h2>Daftar Komik</h2></div>
+        <span class="count" id="comic-count">1 komik</span>
+      </div>
+      <div class="comic-grid">
+        <a class="comic-card" href="reader.html?comic=reborn">
+          <div class="cover">
+            <img src="komik/reborn/cover.jpg" alt="Cover REBORN — THE SUPREME GOD KING"
+                 onerror="this.style.display='none';this.parentElement.classList.add('placeholder')">
+            <span class="cover-fallback">REBORN</span>
+          </div>
+          <div class="comic-info">
+            <h3>REBORN — THE SUPREME GOD KING</h3>
+            <p>Fantasy · Cultivation · Action</p>
+            <span class="read-label">Baca komik <b>↗</b></span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer><b>KOMIKK.</b><span>Website komik independen.</span></footer>
+</body>
+</html>
