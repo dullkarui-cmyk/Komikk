@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101018">
+  <title>Baca Komik — KOMIKK</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .episode-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 0}
+    .episode-nav a,.episode-nav select{display:inline-block;padding:10px 13px;border:1px solid #555;border-radius:9px;background:#242331;color:#fff;font:inherit;text-decoration:none}
+    .episode-nav a[aria-disabled="true"]{opacity:.4;pointer-events:none}
+    .episode-picker{display:flex;align-items:center;gap:8px}
+    .episode-status{text-align:center;font-size:.9rem;opacity:.8;margin:8px 0}
+  </style>
+</head>
+<body class="reader-page">
+  <header class="reader-bar">
+    <a href="index.html" class="back">← Kembali</a>
+    <a class="brand" href="index.html">KOMIKK<span>.</span></a>
+    <span class="bar-spacer"></span>
+  </header>
+  <main class="reader">
+    <div class="reader-heading">
+      <p class="eyebrow">SEDANG DIBACA</p>
+      <h1>REBORN — THE SUPREME GOD KING</h1>
+      <p id="episodeHeading">EPISODE 1 · Geser ke bawah untuk membaca</p>
+    </div>
+    <div class="episode-nav" aria-label="Navigasi episode atas">
+      <a id="prevTop" href="#" aria-disabled="true">← Sebelumnya</a>
+      <label class="episode-picker">Pilih
+        <select id="episodeSelect" aria-label="Pilih episode"></select>
+      </label>
+      <a id="nextTop" href="#">Selanjutnya →</a>
+    </div>
+    <p class="episode-status" id="episodeStatus"></p>
+    <div id="pages" class="pages" aria-live="polite"></div>
+    <div class="episode-nav" aria-label="Navigasi episode bawah">
+      <a id="prevBottom" href="#" aria-disabled="true">← Sebelumnya</a>
+      <span id="bottomLabel" class="episode-status">EPISODE 1</span>
+      <a id="nextBottom" href="#">Selanjutnya →</a>
+    </div>
+    <div class="reader-bottom">
+      <a href="index.html">← Kembali ke daftar komik</a>
+    </div>
+  </main>
+  <script src="reader.js"></script>
+</body>
+</html>
