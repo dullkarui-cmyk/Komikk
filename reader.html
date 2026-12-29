@@ -1,51 +1,37 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101018">
-  <title>Baca Komik</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baca Komik — KOMIKK</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    .part-nav{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0}
-    .part-nav a,.part-nav button,.part-nav select{border:1px solid #555;border-radius:9px;padding:10px 13px;background:#242331;color:#fff;font:inherit;text-decoration:none}
-    .part-nav a[aria-disabled="true"]{opacity:.4;pointer-events:none}
-    .part-picker{display:flex;align-items:center;gap:8px;color:inherit}
-    .part-nav select{max-width:160px}
-    .part-status{text-align:center;font-size:.9rem;opacity:.8;margin:8px 0}
-  </style>
 </head>
-<body class="reader-page">
-  <header class="reader-bar">
-    <a href="index.html" class="back">← Kembali</a>
-    <a class="brand" href="index.html">KOMIKK<span>.</span></a>
-    <span class="bar-spacer"></span>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">KOMIKK.</a>
   </header>
-  <main class="reader">
-    <div class="reader-heading">
-      <p class="eyebrow">SEDANG DIBACA</p>
-      <h1>REBORN — THE SUPREME GOD KING</h1>
-      <p id="partHeading">Episode 1· Geser ke bawah untuk membaca</p>
+
+  <main class="reader-container">
+    <h1>REBORN — THE SUPREME GOD KING</h1>
+
+    <h2 id="currentEpisode">EPISODE 1</h2>
+
+    <div class="episode-navigation">
+      <button id="prevEpisode">Sebelumnya</button>
+      <button id="nextEpisode">Selanjutnya</button>
     </div>
 
-    <div class="part-nav" aria-label="Navigasi bagian atas">
-      <a id="prevTop" href="#" aria-disabled="true">← Sebelumnya</a>
-      <label class="part-picker">Episode 
-        <select id="partSelect" aria-label="Pilih episode"></select>
-      </label>
-      <a id="nextTop" href="#">Selanjutnya →</a>
-    </div>
-    <p class="part-status" id="partStatus"></p>
-    <div id="pages" class="pages" aria-live="polite"></div>
-    <div class="part-nav" aria-label="Navigasi bagian bawah">
-      <a id="prevBottom" href="#" aria-disabled="true">← Sebelumnya</a>
-      <span class="part-status" id="bottomLabel">Episode 1</span>
-      <a id="nextBottom" href="#">Selanjutnya →</a>
-    </div>
-    <div class="reader-bottom">
-      <a href="index.html">← Kembali ke daftar komik</a>
+    <div id="pages"></div>
+
+    <div class="episode-navigation">
+      <button onclick="window.location.href='index.html'">
+        Kembali ke daftar komik
+      </button>
     </div>
   </main>
+
   <script src="reader.js"></script>
 </body>
 </html>
