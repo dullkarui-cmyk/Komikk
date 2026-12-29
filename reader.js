@@ -1,4 +1,4 @@
-// Navigasi episode REBORN. Setiap episode memakai folder bagian-N dan slide-01.jpg s.d. slide-24.jpg.
+// Navigasi episode REBORN. Setiap episode memakai folder episode-N dan slide-01.jpg s.d. slide-24.jpg.
 const pages = document.getElementById("pages");
 const totalSlides = 24;
 const maxPart = 100; // Naikkan angka ini jika sudah menambahkan episode lebih dari 100.
