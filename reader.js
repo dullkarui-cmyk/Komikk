@@ -22,7 +22,7 @@ function setNav(id, target) {
 function showPages() {
   const folder = partFolder(currentPart);
   document.getElementById("partHeading").textContent =
-    `Bagian ${currentPart} · Geser ke bawah untuk membaca`;
+    `Episode ${currentPart} · Geser ke bawah untuk membaca`;
   document.getElementById("partStatus").textContent = `REBORN · BAGIAN ${currentPart}`;
   document.getElementById("bottomLabel").textContent = `Episode ${currentPart}`;
 
@@ -47,7 +47,7 @@ function showPages() {
     const img = document.createElement("img");
     img.className = "page-image";
     img.src = `${folder}slide-${number}.jpg`;
-    img.alt = `Bagian ${currentPart}, Slide ${i}`;
+    img.alt = `Episode ${currentPart}, Slide ${i}`;
     img.loading = i <= 2 ? "eager" : "lazy";
     img.onload = () => { loaded++; };
     img.onerror = () => img.remove();
