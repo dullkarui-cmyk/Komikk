@@ -47,5 +47,19 @@
     </div>
   </main>
   <script src="reader.js"></script>
+
+<script>
+document.addEventListener("contextmenu", function(event) {
+  if (event.target.closest("#pages")) {
+    event.preventDefault();
+  }
+});
+
+document.addEventListener("dragstart", function(event) {
+  if (event.target.closest("#pages")) {
+    event.preventDefault();
+  }
+});
+</script>
 </body>
 </html>
