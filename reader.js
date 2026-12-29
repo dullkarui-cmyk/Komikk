@@ -1,4 +1,4 @@
-// Navigasi episode REBORN. Setiap bagian memakai folder episode-N dan slide-01.jpg s.d. slide-24.jpg.
+// Navigasi episode REBORN. Setiap bagian memakai folder EPISODE-N dan slide-01.jpg s.d. slide-24.jpg.
 const pages = document.getElementById("pages");
 const totalSlides = 24;
 const maxPart = 50; // Naikkan angka ini jika sudah menambahkan bagian lebih dari 30.
@@ -6,7 +6,7 @@ const params = new URLSearchParams(location.search);
 let currentPart = Math.max(1, Math.min(maxPart, Number(params.get("EPISODE")) || 1));
 
 const partFolder = n => `komik/reborn/bagian-${n}/`;
-const partUrl = n => `reader.html?episode=${n}`;
+const partUrl = n => `reader.html?EPISODE=${n}`;
 
 function setNav(id, target) {
   const link = document.getElementById(id);
@@ -24,7 +24,7 @@ function showPages() {
   document.getElementById("partHeading").textContent =
     `Episode ${currentPart} · Geser ke bawah untuk membaca`;
   document.getElementById("partStatus").textContent = `REBORN · BAGIAN ${currentPart}`;
-  document.getElementById("bottomLabel").textContent = `Episode ${currentPart}`;
+  document.getElementById("bottomLabel").textContent = `EPISODE ${currentPart}`;
 
   ["prevTop", "prevBottom"].forEach(id => setNav(id, currentPart - 1));
   ["nextTop", "nextBottom"].forEach(id => setNav(id, currentPart + 1));
@@ -34,7 +34,7 @@ function showPages() {
   for (let n = 1; n <= maxPart; n++) {
     const option = document.createElement("option");
     option.value = String(n);
-    option.textContent = `Episode ${n}`;
+    option.textContent = `EPISODE ${n}`;
     if (n === currentPart) option.selected = true;
     select.appendChild(option);
   }
