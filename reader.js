@@ -3,7 +3,7 @@ const pages = document.getElementById("pages");
 const totalSlides = 24;
 const maxPart = 30; // Naikkan angka ini jika sudah menambahkan bagian lebih dari 30.
 const params = new URLSearchParams(location.search);
-let currentPart = Math.max(1, Math.min(maxPart, Number(params.get("bagian")) || 1));
+let currentPart = Math.max(1, Math.min(maxPart, Number(params.get("episode")) || 1));
 
 const partFolder = n => `komik/reborn/bagian-${n}/`;
 const partUrl = n => `reader.html?bagian=${n}`;
