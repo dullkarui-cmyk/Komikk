@@ -24,7 +24,7 @@ function showPages() {
   document.getElementById("partHeading").textContent =
     `Bagian ${currentPart} · Geser ke bawah untuk membaca`;
   document.getElementById("partStatus").textContent = `REBORN · BAGIAN ${currentPart}`;
-  document.getElementById("bottomLabel").textContent = `Bagian ${currentPart}`;
+  document.getElementById("bottomLabel").textContent = `EPISODE ${currentPart}`;
 
   ["prevTop", "prevBottom"].forEach(id => setNav(id, currentPart - 1));
   ["nextTop", "nextBottom"].forEach(id => setNav(id, currentPart + 1));
@@ -34,7 +34,7 @@ function showPages() {
   for (let n = 1; n <= maxPart; n++) {
     const option = document.createElement("option");
     option.value = String(n);
-    option.textContent = `Bagian ${n}`;
+    option.textContent = `EPISODE ${n}`;
     if (n === currentPart) option.selected = true;
     select.appendChild(option);
   }
@@ -47,7 +47,7 @@ function showPages() {
     const img = document.createElement("img");
     img.className = "page-image";
     img.src = `${folder}slide-${number}.jpg`;
-    img.alt = `Bagian ${currentPart}, Slide ${i}`;
+    img.alt = `EPISODE ${currentPart}, Slide ${i}`;
     img.loading = i <= 2 ? "eager" : "lazy";
     img.onload = () => { loaded++; };
     img.onerror = () => img.remove();
