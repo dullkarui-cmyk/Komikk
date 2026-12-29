@@ -6,7 +6,7 @@ const params = new URLSearchParams(location.search);
 let currentPart = Math.max(1, Math.min(maxPart, Number(params.get("episode")) || 1));
 
 const partFolder = n => `komik/reborn/bagian-${n}/`;
-const partUrl = n => `reader.html?bagian=${n}`;
+const partUrl = n => `reader.html? episode=${n}`;
 
 function setNav(id, target) {
   const link = document.getElementById(id);
@@ -22,7 +22,7 @@ function setNav(id, target) {
 function showPages() {
   const folder = partFolder(currentPart);
   document.getElementById("partHeading").textContent =
-    `Bagian ${currentPart} · Geser ke bawah untuk membaca`;
+    `Episode ${currentPart} · Geser ke bawah untuk membaca`;
   document.getElementById("partStatus").textContent = `REBORN · BAGIAN ${currentPart}`;
   document.getElementById("bottomLabel").textContent = `Episode ${currentPart}`;
 
