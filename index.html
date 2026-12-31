@@ -89,5 +89,13 @@
   color: #999;
 }
   </style>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.error("Service worker gagal:", error));
+  });
+}
+  </script>
 </body>
 </html>
